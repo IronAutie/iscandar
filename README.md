@@ -4,6 +4,18 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23748412.svg)](https://doi.org/10.5281/zenodo.23748412)
 
+## The Iscandar series
+
+- Paper 1: Iscandar, a deterministic memory allocator of arbitrary
+  radix. Repo: https://github.com/IronAutie/iscandar
+  DOI: https://doi.org/10.5281/zenodo.23748412
+- Paper 2: Iscandar Revisited. Repo:
+  https://github.com/IronAutie/iscandar-k4
+  DOI: https://doi.org/10.5281/zenodo.24044354
+- Paper 3: Debian to Iscandar: Full Speed Ahead! Installing the RAM.
+  Repo: https://github.com/IronAutie/Iscandar-ram
+  DOI: https://doi.org/10.5281/zenodo.24810540
+
 ---
 
 ## Overview
